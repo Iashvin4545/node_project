@@ -1,18 +1,18 @@
-// require express
+// INDRAJEETSINH 
 const express = require('express');
-//initialize a new instance of express
+const router = require("./routes/pages");
+
+
 const app =express();
 //assign a port
 const PORT = 3000;
 
+//implementing routes
+app.use(router);
 
-//route handler
-app.get('/', (req, res) =>{
-    req.setEncoding("Hello, World!");
-});
 
 
 // CREATE OUR SERVER
 app.listen(PORT, ()=>{
-    console.log(`Connected on port ${PORT}`);
+    console.log(`Server is running on http://localhost:${PORT}`);
 });
